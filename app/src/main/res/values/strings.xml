@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">FJGD-DamflixFase7</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_listado">Listado</string>
+    <string name="nav_alta">Añadir</string>
+    <string name="nav_detalle">Detalle</string>
+    <string name="abrir_menu">Abrir Menú</string>
+    <string name="user_name">Usuario DAMFlix</string>
+    <string name="user_role">Crítico de Cine - 42 Películas Vistas</string>
+    <string name="avatar_desc">Avatar</string>
+    <string name="label_titulo">Título</string>
+    <string name="label_director">Director</string>
+    <string name="label_anio">Año</string>
+    <string name="chk_vista">Ya he visto esta película</string>
+    <string name="btn_guardar">Guardar Película</string>
+    <string name="btn_volver">Volver al Catálogo</string>
+    <string name="msg_cargando">Cargando datos de Room en segundo plano...</string>
+    <string name="msg_error">Película no encontrada.</string>
+    <string name="detalle_director">Director/a o Cadena: %1$s</string>
+    <string name="detalle_anio">Año de estreno: %1$d</string>
+    <string name="estado_vista">Estado: Ya vista</string>
+    <string name="estado_pendiente">Estado: Pendiente</string>
+
+    <!-- Fase 8: Cloud Firestore y API REST -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_catalogo">Mi Catálogo Nube</string>
+    <string name="menu_alta">Añadir Película</string>
+    <string name="menu_explorar">Explorar Online</string>
+    <string name="titulo_nueva_pelicula">Nueva Película en Nube</string>
+    <string name="titulo_editar_pelicula">Editar Película</string>
+    <string name="label_ya_vista">Ya he visto esta película</string>
+    <string name="label_buscar_api">Buscar producción online...</string>
+    <string name="btn_actualizar">Actualizar Película</string>
+    <string name="btn_importar_nube">Guardar en mi nube</string>
+    <string name="btn_reintentar">Reintentar</string>
+    <string name="msg_catalogo_vacio">No hay películas en tu nube todavía.</string>
+    <string name="desc_favorito">Marcar como favorita</string>
+    <string name="desc_editar">Editar película</string>
+    <string name="desc_eliminar">Eliminar película</string>
+    <string name="error_sin_conexion">No hay conexión a Internet. Revisa tu red.</string>
+    <string name="error_servidor_http">Error al consultar el catálogo remoto.</string>
+</resources>
